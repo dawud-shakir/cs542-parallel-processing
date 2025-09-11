@@ -1,0 +1,17 @@
+This file contains any messages produced by compilers while
+running configure, to aid debugging if configure makes a mistake.
+
+configure:568: checking for gcc
+configure:681: checking whether the C compiler (/Library/Developer/CommandLineTools/usr/bin/clang -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mmacosx-version-min=15.5 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl,-syslibroot,/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mmacosx-version-min=15.5) works
+configure:697: /Library/Developer/CommandLineTools/usr/bin/clang -o conftest -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mmacosx-version-min=15.5 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl,-syslibroot,/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mmacosx-version-min=15.5 conftest.c  1>&5
+configure:694:1: error: type specifier missing, defaults to 'int'; ISO C99 and later do not support implicit int [-Wimplicit-int]
+  694 | main(){return(0);}
+      | ^
+      | int
+1 error generated.
+configure: failed program was:
+
+#line 692 "configure"
+#include "confdefs.h"
+
+main(){return(0);}

@@ -1,0 +1,3 @@
+/Users/macintosh/Documents/MS Visual Code/C++/matmul/build/CMakeFiles/matmul.dir
+/Users/macintosh/Documents/MS Visual Code/C++/matmul/build/CMakeFiles/edit_cache.dir
+/Users/macintosh/Documents/MS Visual Code/C++/matmul/build/CMakeFiles/rebuild_cache.dir

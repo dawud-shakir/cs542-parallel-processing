@@ -1,0 +1,7 @@
+/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/build/CMakeFiles/TimeIt.dir
+/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/build/CMakeFiles/MPITimeIt.dir
+/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/build/CMakeFiles/coverage_test.dir
+/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/build/CMakeFiles/distclean.dir
+/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/build/CMakeFiles/test.dir
+/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/build/CMakeFiles/edit_cache.dir
+/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/build/CMakeFiles/rebuild_cache.dir

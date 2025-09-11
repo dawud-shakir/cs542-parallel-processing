@@ -1,0 +1,5 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/macintosh/UNM/CS542/In-Class/04 Vectorization/matrix_multiply'
+relocations:     []
+...

@@ -1,0 +1,3699 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/sbin/"
+      - "/opt/anaconda3/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/uname"
+      - "/opt/anaconda3/sbin/uname"
+      - "/opt/anaconda3/uname"
+      - "/Applications/MATLAB_R2025a.app/bin/uname"
+      - "/opt/anaconda3/bin/uname"
+      - "/usr/local/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The system is: Darwin - 24.5.0 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/sbin/"
+      - "/opt/anaconda3/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/gmake"
+      - "/opt/anaconda3/sbin/gmake"
+      - "/opt/anaconda3/gmake"
+      - "/Applications/MATLAB_R2025a.app/bin/gmake"
+      - "/opt/anaconda3/bin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/usr/local/sbin/gmake"
+      - "/System/Cryptexes/App/usr/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/bin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/opt/X11/bin/gmake"
+      - "/Library/Apple/usr/bin/gmake"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/gmake"
+    found: "/opt/anaconda3/bin/make"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "C compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/sbin/"
+      - "/opt/anaconda3/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    found: "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/local/share/cmake/Modules/"
+    found: "/usr/local/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang 
+      Build flags: -march=core2;-mtune=haswell;-mssse3;-ftree-vectorize;-fPIC;-fstack-protector-strong;-O2;-pipe;-isystem;/opt/anaconda3/include
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is Clang, found in:
+        /Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/4.1.0/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:290 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Detecting C compiler apple sysroot: "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang" "-march=core2" "-mtune=haswell" "-mssse3" "-ftree-vectorize" "-fPIC" "-fstack-protector-strong" "-O2" "-pipe" "-isystem" "/opt/anaconda3/include" "-E" "apple-sdk.c"
+        # 1 "apple-sdk.c"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 428 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.c" 2
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 1 3 4
+        # 89 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 90 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h" 1 3 4
+        # 91 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 207 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+        # 196 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 197 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 2 3 4
+        # 198 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 35 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 2 3 4
+        # 199 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 208 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 2 "apple-sdk.c" 2
+        
+        
+      Found apple sysroot: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-ar"
+      - "ar"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    found: "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-ar"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "llvm-ranlib"
+      - "x86_64-apple-darwin13.4.0-ranlib"
+      - "ranlib"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib"
+    found: "/opt/anaconda3/bin/llvm-ranlib"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-strip"
+      - "strip"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    found: "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-strip"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-ld"
+      - "ld"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    found: "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-ld"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-nm"
+      - "llvm-nm"
+      - "x86_64-apple-darwin13.4.0-nm"
+      - "nm"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-nm"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-nm"
+    found: "/opt/anaconda3/bin/llvm-nm"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "llvm-objdump"
+      - "x86_64-apple-darwin13.4.0-objdump"
+      - "objdump"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-objdump"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-objdump"
+    found: "/opt/anaconda3/bin/llvm-objdump"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "llvm-objcopy"
+      - "x86_64-apple-darwin13.4.0-objcopy"
+      - "objcopy"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-objcopy"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-objcopy"
+    found: "/opt/anaconda3/bin/llvm-objcopy"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "llvm-readelf"
+      - "x86_64-apple-darwin13.4.0-readelf"
+      - "readelf"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-readelf"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-readelf"
+    found: "/opt/anaconda3/bin/llvm-readelf"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "llvm-dlltool"
+      - "x86_64-apple-darwin13.4.0-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-dlltool"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-dlltool"
+    found: "/opt/anaconda3/bin/llvm-dlltool"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "llvm-addr2line"
+      - "x86_64-apple-darwin13.4.0-addr2line"
+      - "addr2line"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-addr2line"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-addr2line"
+    found: "/opt/anaconda3/bin/llvm-addr2line"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-tapi"
+      - "tapi"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-tapi"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-tapi"
+      - "/sbin/x86_64-apple-darwin13.4.0-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-tapi"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-tapi"
+      - "/opt/anaconda3/bin/tapi"
+      - "/Applications/MATLAB_R2025a.app/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/opt/X11/bin/tapi"
+      - "/Library/Apple/usr/bin/tapi"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:26 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "LLVM archiver"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "x86_64-apple-darwin13.4.0-llvm-ar"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ar"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:38 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "Generate index for LLVM archive"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:50 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "x86_64-apple-darwin13.4.0-clang-scan-deps"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-clang-scan-deps"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+    found: "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/local/share/cmake/Modules/"
+    found: "/usr/local/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++ 
+      Build flags: -march=core2;-mtune=haswell;-mssse3;-ftree-vectorize;-fPIC;-fstack-protector-strong;-O2;-pipe;-stdlib=libc++;-fvisibility-inlines-hidden;-fmessage-length=0;-isystem;/opt/anaconda3/include
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is Clang, found in:
+        /Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/4.1.0/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:290 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Detecting CXX compiler apple sysroot: "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++" "-march=core2" "-mtune=haswell" "-mssse3" "-ftree-vectorize" "-fPIC" "-fstack-protector-strong" "-O2" "-pipe" "-stdlib=libc++" "-fvisibility-inlines-hidden" "-fmessage-length=0" "-isystem" "/opt/anaconda3/include" "-E" "apple-sdk.cpp"
+        # 1 "apple-sdk.cpp"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 495 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.cpp" 2
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 1 3 4
+        # 89 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 90 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h" 1 3 4
+        # 91 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 207 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+        # 196 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 197 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 2 3 4
+        # 198 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 35 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 2 3 4
+        # 199 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 208 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 2 "apple-sdk.cpp" 2
+        
+        
+      Found apple sysroot: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:26 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "LLVM archiver"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "x86_64-apple-darwin13.4.0-llvm-ar"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ar-19.1"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ar-19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ar19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ar"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ar"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:38 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "Generate index for LLVM archive"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "x86_64-apple-darwin13.4.0-llvm-ranlib"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib-19.1"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib-19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/sbin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-llvm-ranlib"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-llvm-ranlib"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:50 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "x86_64-apple-darwin13.4.0-clang-scan-deps"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-clang-scan-deps-19.1"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-clang-scan-deps-19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-clang-scan-deps19"
+      - "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/Applications/MATLAB_R2025a.app/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/usr/local/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/System/Cryptexes/App/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/usr/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/sbin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/opt/X11/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/Library/Apple/usr/bin/x86_64-apple-darwin13.4.0-clang-scan-deps"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-apple-darwin13.4.0-clang-scan-deps"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Platform/Darwin.cmake:76 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_INSTALL_NAME_TOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "install_name_tool"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/sbin/"
+      - "/opt/anaconda3/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    found: "/opt/anaconda3/bin/install_name_tool"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z"
+      binary: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_C_FLAGS: "-march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -isystem /opt/anaconda3/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /opt/anaconda3/bin/make -f Makefile cmTC_4dd6a/fast
+        /opt/anaconda3/bin/make  -f CMakeFiles/cmTC_4dd6a.dir/build.make CMakeFiles/cmTC_4dd6a.dir/build
+        make[1]: Entering directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z'
+        Building C object CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang   -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk   -v -Wl,-v -MD -MT CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c
+        clang version 19.1.7
+        Target: x86_64-apple-darwin13.4.0
+        Thread model: posix
+        InstalledDir: /opt/anaconda3/bin
+        x86_64-apple-darwin13.4: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         (in-process)
+         "/opt/anaconda3/bin/clang-19" -cc1 -triple x86_64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=15.5 -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -target-cpu core2 -target-feature +ssse3 -tune-cpu haswell -debugger-tuning=lldb -fdebug-compilation-dir=/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z -target-linker-version 951.9 -v -fcoverage-compilation-dir=/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z -resource-dir /opt/anaconda3/lib/clang/19 -dependency-file CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -sys-header-deps -isystem /opt/anaconda3/include -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /opt/anaconda3/lib/clang/19/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -O2 -ferror-limit 19 -stack-protector 2 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -vectorize-loops -vectorize-slp -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -x c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 19.1.7 based upon LLVM 19.1.7 default target x86_64-apple-darwin24.5.0
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/anaconda3/include
+         /opt/anaconda3/lib/clang/19/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
+        End of search list.
+        Linking C executable cmTC_4dd6a
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4dd6a.dir/link.txt --verbose=1
+        clang version 19.1.7
+        Target: x86_64-apple-darwin13.4.0
+        Thread model: posix
+        InstalledDir: /opt/anaconda3/bin
+         "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-ld" -demangle -lto_library /opt/anaconda3/lib/libLTO.19.1.dylib -dynamic -arch x86_64 -platform_version macos 15.0.0 15.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_4dd6a -L/opt/anaconda3/lib -search_paths_first -headerpad_max_install_names -headerpad_max_install_names -dead_strip_dylibs -rpath /opt/anaconda3/lib -v CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -lSystem /opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld  PROJECT:ld64-951.9
+        BUILD 16:53:21 Apr  5 2025
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em (tvOS)
+        Library search paths:
+        	/opt/anaconda3/lib
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib
+        Framework search paths:
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib -v -Wl,-v CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -o cmTC_4dd6a
+        make[1]: Leaving directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:122 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/anaconda3/include]
+          add: [/opt/anaconda3/lib/clang/19/include]
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        end of search list found
+        collapse include dir [/opt/anaconda3/include] ==> [/opt/anaconda3/include]
+        collapse include dir [/opt/anaconda3/lib/clang/19/include] ==> [/opt/anaconda3/lib/clang/19/include]
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        implicit include dirs: [/opt/anaconda3/include;/opt/anaconda3/lib/clang/19/include;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /opt/anaconda3/bin/make -f Makefile cmTC_4dd6a/fast]
+        ignore line: [/opt/anaconda3/bin/make  -f CMakeFiles/cmTC_4dd6a.dir/build.make CMakeFiles/cmTC_4dd6a.dir/build]
+        ignore line: [make[1]: Entering directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z']
+        ignore line: [Building C object CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang   -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk   -v -Wl -v -MD -MT CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang version 19.1.7]
+        ignore line: [Target: x86_64-apple-darwin13.4.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/anaconda3/bin]
+        ignore line: [x86_64-apple-darwin13.4: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ (in-process)]
+        ignore line: [ "/opt/anaconda3/bin/clang-19" -cc1 -triple x86_64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=15.5 -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -target-cpu core2 -target-feature +ssse3 -tune-cpu haswell -debugger-tuning=lldb -fdebug-compilation-dir=/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z -target-linker-version 951.9 -v -fcoverage-compilation-dir=/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z -resource-dir /opt/anaconda3/lib/clang/19 -dependency-file CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -sys-header-deps -isystem /opt/anaconda3/include -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /opt/anaconda3/lib/clang/19/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -O2 -ferror-limit 19 -stack-protector 2 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -vectorize-loops -vectorize-slp -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -x c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 19.1.7 based upon LLVM 19.1.7 default target x86_64-apple-darwin24.5.0]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/anaconda3/include]
+        ignore line: [ /opt/anaconda3/lib/clang/19/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [Linking C executable cmTC_4dd6a]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4dd6a.dir/link.txt --verbose=1]
+        ignore line: [clang version 19.1.7]
+        ignore line: [Target: x86_64-apple-darwin13.4.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/anaconda3/bin]
+        link line: [ "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-ld" -demangle -lto_library /opt/anaconda3/lib/libLTO.19.1.dylib -dynamic -arch x86_64 -platform_version macos 15.0.0 15.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_4dd6a -L/opt/anaconda3/lib -search_paths_first -headerpad_max_install_names -headerpad_max_install_names -dead_strip_dylibs -rpath /opt/anaconda3/lib -v CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -lSystem /opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a]
+          arg [/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/opt/anaconda3/lib/libLTO.19.1.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [x86_64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [15.0.0] ==> ignore
+          arg [15.5] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk] ==> ignore
+          arg [-mllvm] ==> ignore
+          arg [-enable-linkonceodr-outlining] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_4dd6a] ==> ignore
+          arg [-L/opt/anaconda3/lib] ==> dir [/opt/anaconda3/lib]
+          arg [-search_paths_first] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-dead_strip_dylibs] ==> ignore
+          arg [-rpath] ==> ignore
+          arg [/opt/anaconda3/lib] ==> ignore
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lSystem] ==> lib [System]
+          arg [/opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a] ==> lib [/opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a]
+        ignore line: [@(#)PROGRAM:ld  PROJECT:ld64-951.9]
+        ignore line: [BUILD 16:53:21 Apr  5 2025]
+        ignore line: [configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em (tvOS)]
+        ignore line: [Library search paths:]
+        ignore line: [	/opt/anaconda3/lib]
+        ignore line: [	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        ignore line: [Framework search paths:]
+        ignore line: [	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        ignore line: [/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl -search_paths_first -Wl -headerpad_max_install_names -Wl -headerpad_max_install_names -Wl -dead_strip_dylibs -Wl -rpath /opt/anaconda3/lib -L/opt/anaconda3/lib -v -Wl -v CMakeFiles/cmTC_4dd6a.dir/CMakeCCompilerABI.c.o -o cmTC_4dd6a]
+        ignore line: [make[1]: Leaving directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-s7og1Z']
+        ignore line: []
+        ignore line: []
+        Library search paths: [;/opt/anaconda3/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        Framework search paths: [;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        remove lib [System]
+        remove lib [/opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/opt/anaconda3/lib] ==> [/opt/anaconda3/lib]
+        collapse library dir [/opt/anaconda3/lib] ==> [/opt/anaconda3/lib]
+        collapse library dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        collapse framework dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: [/opt/anaconda3/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        implicit fwks: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa"
+      binary: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_FLAGS: "-march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /opt/anaconda3/bin/make -f Makefile cmTC_24b80/fast
+        /opt/anaconda3/bin/make  -f CMakeFiles/cmTC_24b80.dir/build.make CMakeFiles/cmTC_24b80.dir/build
+        make[1]: Entering directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa'
+        Building CXX object CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++   -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk   -v -Wl,-v -MD -MT CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        clang version 19.1.7
+        Target: x86_64-apple-darwin13.4.0
+        Thread model: posix
+        InstalledDir: /opt/anaconda3/bin
+        x86_64-apple-darwin13.4: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         (in-process)
+         "/opt/anaconda3/bin/clang-19" -cc1 -triple x86_64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=15.5 -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -target-cpu core2 -target-feature +ssse3 -tune-cpu haswell -debugger-tuning=lldb -fdebug-compilation-dir=/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa -target-linker-version 951.9 -v -fcoverage-compilation-dir=/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa -resource-dir /opt/anaconda3/lib/clang/19 -dependency-file CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isystem /opt/anaconda3/include -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -stdlib=libc++ -internal-isystem /opt/anaconda3/bin/../include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /opt/anaconda3/lib/clang/19/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -O2 -fdeprecated-macro -ferror-limit 19 -fvisibility-inlines-hidden -stack-protector 2 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -vectorize-loops -vectorize-slp -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 19.1.7 based upon LLVM 19.1.7 default target x86_64-apple-darwin24.5.0
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/anaconda3/include
+         /opt/anaconda3/bin/../include/c++/v1
+         /opt/anaconda3/lib/clang/19/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
+        End of search list.
+        Linking CXX executable cmTC_24b80
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_24b80.dir/link.txt --verbose=1
+        clang version 19.1.7
+        Target: x86_64-apple-darwin13.4.0
+        Thread model: posix
+        InstalledDir: /opt/anaconda3/bin
+         "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-ld" -demangle -lto_library /opt/anaconda3/lib/libLTO.19.1.dylib -dynamic -arch x86_64 -platform_version macos 15.0.0 15.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_24b80 -L/opt/anaconda3/lib -search_paths_first -headerpad_max_install_names -headerpad_max_install_names -dead_strip_dylibs -rpath /opt/anaconda3/lib -v CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld  PROJECT:ld64-951.9
+        BUILD 16:53:21 Apr  5 2025
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em (tvOS)
+        Library search paths:
+        	/opt/anaconda3/lib
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib
+        Framework search paths:
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++ -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib -v -Wl,-v CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_24b80
+        make[1]: Leaving directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:122 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/anaconda3/include]
+          add: [/opt/anaconda3/bin/../include/c++/v1]
+          add: [/opt/anaconda3/lib/clang/19/include]
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        end of search list found
+        collapse include dir [/opt/anaconda3/include] ==> [/opt/anaconda3/include]
+        collapse include dir [/opt/anaconda3/bin/../include/c++/v1] ==> [/opt/anaconda3/include/c++/v1]
+        collapse include dir [/opt/anaconda3/lib/clang/19/include] ==> [/opt/anaconda3/lib/clang/19/include]
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        implicit include dirs: [/opt/anaconda3/include;/opt/anaconda3/include/c++/v1;/opt/anaconda3/lib/clang/19/include;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /opt/anaconda3/bin/make -f Makefile cmTC_24b80/fast]
+        ignore line: [/opt/anaconda3/bin/make  -f CMakeFiles/cmTC_24b80.dir/build.make CMakeFiles/cmTC_24b80.dir/build]
+        ignore line: [make[1]: Entering directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa']
+        ignore line: [Building CXX object CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++   -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk   -v -Wl -v -MD -MT CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang version 19.1.7]
+        ignore line: [Target: x86_64-apple-darwin13.4.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/anaconda3/bin]
+        ignore line: [x86_64-apple-darwin13.4: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ (in-process)]
+        ignore line: [ "/opt/anaconda3/bin/clang-19" -cc1 -triple x86_64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=15.5 -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -target-cpu core2 -target-feature +ssse3 -tune-cpu haswell -debugger-tuning=lldb -fdebug-compilation-dir=/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa -target-linker-version 951.9 -v -fcoverage-compilation-dir=/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa -resource-dir /opt/anaconda3/lib/clang/19 -dependency-file CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isystem /opt/anaconda3/include -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -stdlib=libc++ -internal-isystem /opt/anaconda3/bin/../include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /opt/anaconda3/lib/clang/19/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -O2 -fdeprecated-macro -ferror-limit 19 -fvisibility-inlines-hidden -stack-protector 2 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -vectorize-loops -vectorize-slp -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 19.1.7 based upon LLVM 19.1.7 default target x86_64-apple-darwin24.5.0]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/anaconda3/include]
+        ignore line: [ /opt/anaconda3/bin/../include/c++/v1]
+        ignore line: [ /opt/anaconda3/lib/clang/19/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [Linking CXX executable cmTC_24b80]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_24b80.dir/link.txt --verbose=1]
+        ignore line: [clang version 19.1.7]
+        ignore line: [Target: x86_64-apple-darwin13.4.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/anaconda3/bin]
+        link line: [ "/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-ld" -demangle -lto_library /opt/anaconda3/lib/libLTO.19.1.dylib -dynamic -arch x86_64 -platform_version macos 15.0.0 15.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_24b80 -L/opt/anaconda3/lib -search_paths_first -headerpad_max_install_names -headerpad_max_install_names -dead_strip_dylibs -rpath /opt/anaconda3/lib -v CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a]
+          arg [/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/opt/anaconda3/lib/libLTO.19.1.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [x86_64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [15.0.0] ==> ignore
+          arg [15.5] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk] ==> ignore
+          arg [-mllvm] ==> ignore
+          arg [-enable-linkonceodr-outlining] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_24b80] ==> ignore
+          arg [-L/opt/anaconda3/lib] ==> dir [/opt/anaconda3/lib]
+          arg [-search_paths_first] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-dead_strip_dylibs] ==> ignore
+          arg [-rpath] ==> ignore
+          arg [/opt/anaconda3/lib] ==> ignore
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lc++] ==> lib [c++]
+          arg [-lSystem] ==> lib [System]
+          arg [/opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a] ==> lib [/opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a]
+        ignore line: [@(#)PROGRAM:ld  PROJECT:ld64-951.9]
+        ignore line: [BUILD 16:53:21 Apr  5 2025]
+        ignore line: [configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em (tvOS)]
+        ignore line: [Library search paths:]
+        ignore line: [	/opt/anaconda3/lib]
+        ignore line: [	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        ignore line: [Framework search paths:]
+        ignore line: [	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        ignore line: [/opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++ -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl -search_paths_first -Wl -headerpad_max_install_names -Wl -headerpad_max_install_names -Wl -dead_strip_dylibs -Wl -rpath /opt/anaconda3/lib -L/opt/anaconda3/lib -v -Wl -v CMakeFiles/cmTC_24b80.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_24b80]
+        ignore line: [make[1]: Leaving directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-3JwcMa']
+        ignore line: []
+        ignore line: []
+        Library search paths: [;/opt/anaconda3/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        Framework search paths: [;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        remove lib [System]
+        remove lib [/opt/anaconda3/lib/clang/19/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/opt/anaconda3/lib] ==> [/opt/anaconda3/lib]
+        collapse library dir [/opt/anaconda3/lib] ==> [/opt/anaconda3/lib]
+        collapse library dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        collapse framework dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        implicit libs: [c++]
+        implicit objs: []
+        implicit dirs: [/opt/anaconda3/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        implicit fwks: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:69 (find_program)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:270 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "program"
+    variable: "PKG_CONFIG_EXECUTABLE"
+    description: "pkg-config executable"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "pkg-config"
+      - "pkgconf"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/sbin/"
+      - "/opt/anaconda3/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+      - "/sw/bin/"
+      - "/sw/sbin/"
+      - "/sw/"
+      - "/opt/local/bin/"
+      - "/opt/local/sbin/"
+      - "/opt/local/"
+      - "/Users/macintosh/Applications/"
+      - "/Applications/"
+    searched_directories:
+      - "/opt/anaconda3/bin/pkg-config"
+      - "/opt/anaconda3/bin/pkgconf"
+      - "/opt/anaconda3/sbin/pkg-config"
+      - "/opt/anaconda3/sbin/pkgconf"
+      - "/opt/anaconda3/pkg-config"
+      - "/opt/anaconda3/pkgconf"
+      - "/Applications/MATLAB_R2025a.app/bin/pkg-config"
+      - "/Applications/MATLAB_R2025a.app/bin/pkgconf"
+      - "/opt/anaconda3/bin/pkg-config"
+      - "/opt/anaconda3/bin/pkgconf"
+      - "/usr/local/bin/pkg-config"
+      - "/usr/local/bin/pkgconf"
+      - "/usr/local/sbin/pkg-config"
+      - "/usr/local/sbin/pkgconf"
+      - "/System/Cryptexes/App/usr/bin/pkg-config"
+      - "/System/Cryptexes/App/usr/bin/pkgconf"
+      - "/usr/bin/pkg-config"
+      - "/usr/bin/pkgconf"
+      - "/bin/pkg-config"
+      - "/bin/pkgconf"
+      - "/usr/sbin/pkg-config"
+      - "/usr/sbin/pkgconf"
+      - "/sbin/pkg-config"
+      - "/sbin/pkgconf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/pkg-config"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/pkgconf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/pkg-config"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/pkgconf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/pkg-config"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/pkgconf"
+      - "/opt/X11/bin/pkg-config"
+      - "/opt/X11/bin/pkgconf"
+      - "/Library/Apple/usr/bin/pkg-config"
+      - "/Library/Apple/usr/bin/pkgconf"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/pkg-config"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/pkgconf"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/pkg-config"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/pkgconf"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/pkg-config"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/pkgconf"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/pkg-config"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/pkgconf"
+      - "/usr/local/bin/pkg-config"
+      - "/usr/local/bin/pkgconf"
+      - "/usr/local/sbin/pkg-config"
+      - "/usr/local/sbin/pkgconf"
+      - "/usr/local/pkg-config"
+      - "/usr/local/pkgconf"
+      - "/usr/bin/pkg-config"
+      - "/usr/bin/pkgconf"
+      - "/usr/sbin/pkg-config"
+      - "/usr/sbin/pkgconf"
+      - "/usr/pkg-config"
+      - "/usr/pkgconf"
+      - "/bin/pkg-config"
+      - "/bin/pkgconf"
+      - "/sbin/pkg-config"
+      - "/sbin/pkgconf"
+      - "/usr/X11R6/bin/pkg-config"
+      - "/usr/X11R6/bin/pkgconf"
+      - "/usr/X11R6/sbin/pkg-config"
+      - "/usr/X11R6/sbin/pkgconf"
+      - "/usr/X11R6/pkg-config"
+      - "/usr/X11R6/pkgconf"
+      - "/usr/pkg/bin/pkg-config"
+      - "/usr/pkg/bin/pkgconf"
+      - "/usr/pkg/sbin/pkg-config"
+      - "/usr/pkg/sbin/pkgconf"
+      - "/usr/pkg/pkg-config"
+      - "/usr/pkg/pkgconf"
+      - "/opt/bin/pkg-config"
+      - "/opt/bin/pkgconf"
+      - "/opt/sbin/pkg-config"
+      - "/opt/sbin/pkgconf"
+      - "/opt/pkg-config"
+      - "/opt/pkgconf"
+      - "/sw/bin/pkg-config"
+      - "/sw/bin/pkgconf"
+      - "/sw/sbin/pkg-config"
+      - "/sw/sbin/pkgconf"
+      - "/sw/pkg-config"
+      - "/sw/pkgconf"
+      - "/opt/local/bin/pkg-config"
+      - "/opt/local/bin/pkgconf"
+      - "/opt/local/sbin/pkg-config"
+      - "/opt/local/sbin/pkgconf"
+      - "/opt/local/pkg-config"
+      - "/opt/local/pkgconf"
+      - "/Users/macintosh/Applications/pkg-config"
+      - "/Users/macintosh/Applications/pkgconf"
+      - "/Applications/pkg-config"
+      - "/Applications/pkgconf"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_APPBUNDLE_PATH:
+        - "/Users/macintosh/Applications"
+        - "/Applications"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1374 (find_program)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "program"
+    variable: "MPIEXEC_EXECUTABLE"
+    description: "Executable for running MPI programs."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpiexec"
+      - "mpiexec.hydra"
+      - "mpiexec.mpd"
+      - "mpirun"
+      - "lamexec"
+      - "srun"
+    candidate_directories:
+      - "/opt/anaconda3/bin/bin/"
+      - "/opt/anaconda3/bin/sbin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/sbin/bin/"
+      - "/opt/anaconda3/sbin/sbin/"
+      - "/opt/anaconda3/sbin/"
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/sbin/"
+      - "/opt/anaconda3/"
+      - "/Applications/MATLAB_R2025a.app/bin/bin/"
+      - "/Applications/MATLAB_R2025a.app/bin/sbin/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/bin/"
+      - "/opt/anaconda3/bin/sbin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/bin/"
+      - "/usr/local/bin/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/bin/"
+      - "/usr/local/sbin/sbin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/bin/"
+      - "/System/Cryptexes/App/usr/bin/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/bin/"
+      - "/usr/bin/sbin/"
+      - "/usr/bin/"
+      - "/bin/bin/"
+      - "/bin/sbin/"
+      - "/bin/"
+      - "/usr/sbin/bin/"
+      - "/usr/sbin/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/bin/"
+      - "/sbin/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/bin/"
+      - "/opt/X11/bin/sbin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/bin/"
+      - "/Library/Apple/usr/bin/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/sbin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/bin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/sbin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/bin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/sbin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/usr/local/bin/bin/"
+      - "/usr/local/bin/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/bin/"
+      - "/usr/local/sbin/sbin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/bin/"
+      - "/usr/bin/sbin/"
+      - "/usr/bin/"
+      - "/usr/sbin/bin/"
+      - "/usr/sbin/sbin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/bin/"
+      - "/bin/sbin/"
+      - "/bin/"
+      - "/sbin/bin/"
+      - "/sbin/sbin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/bin/"
+      - "/usr/X11R6/bin/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/bin/"
+      - "/usr/X11R6/sbin/sbin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/bin/"
+      - "/usr/pkg/bin/sbin/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/bin/"
+      - "/usr/pkg/sbin/sbin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/bin/"
+      - "/opt/bin/sbin/"
+      - "/opt/bin/"
+      - "/opt/sbin/bin/"
+      - "/opt/sbin/sbin/"
+      - "/opt/sbin/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+      - "/sw/bin/bin/"
+      - "/sw/bin/sbin/"
+      - "/sw/bin/"
+      - "/sw/sbin/bin/"
+      - "/sw/sbin/sbin/"
+      - "/sw/sbin/"
+      - "/sw/bin/"
+      - "/sw/sbin/"
+      - "/sw/"
+      - "/opt/local/bin/bin/"
+      - "/opt/local/bin/sbin/"
+      - "/opt/local/bin/"
+      - "/opt/local/sbin/bin/"
+      - "/opt/local/sbin/sbin/"
+      - "/opt/local/sbin/"
+      - "/opt/local/bin/"
+      - "/opt/local/sbin/"
+      - "/opt/local/"
+      - "/Users/macintosh/Applications/bin/"
+      - "/Users/macintosh/Applications/sbin/"
+      - "/Users/macintosh/Applications/"
+      - "/Applications/bin/"
+      - "/Applications/sbin/"
+      - "/Applications/"
+    searched_directories:
+      - "/opt/anaconda3/bin/bin/mpiexec"
+      - "/opt/anaconda3/bin/sbin/mpiexec"
+      - "/opt/anaconda3/bin/mpiexec"
+      - "/opt/anaconda3/sbin/bin/mpiexec"
+      - "/opt/anaconda3/sbin/sbin/mpiexec"
+      - "/opt/anaconda3/sbin/mpiexec"
+      - "/opt/anaconda3/bin/mpiexec"
+      - "/opt/anaconda3/sbin/mpiexec"
+      - "/opt/anaconda3/mpiexec"
+      - "/Applications/MATLAB_R2025a.app/bin/bin/mpiexec"
+      - "/Applications/MATLAB_R2025a.app/bin/sbin/mpiexec"
+      - "/Applications/MATLAB_R2025a.app/bin/mpiexec"
+      - "/opt/anaconda3/bin/bin/mpiexec"
+      - "/opt/anaconda3/bin/sbin/mpiexec"
+      - "/opt/anaconda3/bin/mpiexec"
+      - "/usr/local/bin/bin/mpiexec"
+      - "/usr/local/bin/sbin/mpiexec"
+    found: "/usr/local/bin/mpiexec"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_APPBUNDLE_PATH:
+        - "/Users/macintosh/Applications"
+        - "/Applications"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1525 (find_program)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "program"
+    variable: "MPI_C_COMPILER"
+    description: "MPI compiler for C"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpicc"
+      - "mpcc"
+      - "mpicc_r"
+      - "mpcc_r"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+    found: "/usr/local/bin/mpicc"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_APPBUNDLE_PATH:
+        - "/Users/macintosh/Applications"
+        - "/Applications"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:836 (find_library)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1561 (_MPI_interrogate_compiler)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "MPI_mpi_LIBRARY"
+    description: "Location of the mpi library for MPI"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpi"
+      - "libmpi"
+    candidate_directories:
+      - "/opt/anaconda3/lib/"
+      - "/opt/anaconda3/"
+      - "/usr/local/Cellar/open-mpi/5.0.8/lib/"
+      - "/opt/anaconda3/lib/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/opt/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    searched_directories:
+      - "/opt/anaconda3/lib/"
+      - "/opt/anaconda3/"
+    found: "/usr/local/Cellar/open-mpi/5.0.8/lib/libmpi.dylib"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1168 (find_path)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1642 (_MPI_split_include_dirs)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "path"
+    variable: "MPI_C_HEADER_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpi.h"
+    candidate_directories:
+      - "/opt/anaconda3/include/"
+      - "/opt/anaconda3/"
+      - "/usr/local/Cellar/open-mpi/5.0.8/include/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/usr/local/include/"
+      - "/usr/local/"
+      - "/usr/include/"
+      - "/usr/"
+      - "/include/"
+      - "/usr/X11R6/include/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/include/"
+      - "/usr/pkg/"
+      - "/opt/include/"
+      - "/opt/"
+      - "/sw/include/"
+      - "/sw/"
+      - "/opt/local/include/"
+      - "/opt/local/"
+      - "/usr/include/X11/"
+      - "/Users/macintosh/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/Network/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    searched_directories:
+      - "/opt/anaconda3/include/mpi.h"
+      - "/opt/anaconda3/mpi.h"
+    found: "/usr/local/Cellar/open-mpi/5.0.8/include/"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1286 (try_compile)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1330 (_MPI_try_staged_settings)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1653 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:10 (find_package)"
+    description: "The MPI test test_mpi for C in mode normal"
+    directories:
+      source: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-AexTPX"
+      binary: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-AexTPX"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_C_FLAGS: "-march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem /opt/anaconda3/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+    buildResult:
+      variable: "MPI_RESULT_C_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-AexTPX'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /opt/anaconda3/bin/make -f Makefile cmTC_491e1/fast
+        /opt/anaconda3/bin/make  -f CMakeFiles/cmTC_491e1.dir/build.make CMakeFiles/cmTC_491e1.dir/build
+        make[1]: Entering directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-AexTPX'
+        Building C object CMakeFiles/cmTC_491e1.dir/test_mpi.c.o
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang  -isystem /usr/local/Cellar/open-mpi/5.0.8/include -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem /opt/anaconda3/include  -std=gnu99 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -MD -MT CMakeFiles/cmTC_491e1.dir/test_mpi.c.o -MF CMakeFiles/cmTC_491e1.dir/test_mpi.c.o.d -o CMakeFiles/cmTC_491e1.dir/test_mpi.c.o -c /Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-AexTPX/test_mpi.c
+        Linking C executable cmTC_491e1
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_491e1.dir/link.txt --verbose=1
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib  CMakeFiles/cmTC_491e1.dir/test_mpi.c.o -o cmTC_491e1  /usr/local/Cellar/open-mpi/5.0.8/lib/libmpi.dylib
+        make[1]: Leaving directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-AexTPX'
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1525 (find_program)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "program"
+    variable: "MPI_CXX_COMPILER"
+    description: "MPI compiler for CXX"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpicxx"
+      - "mpiCC"
+      - "mpcxx"
+      - "mpCC"
+      - "mpic++"
+      - "mpc++"
+      - "mpicxx_r"
+      - "mpiCC_r"
+      - "mpcxx_r"
+      - "mpCC_r"
+      - "mpic++_r"
+      - "mpc++_r"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+    found: "/usr/local/bin/mpicxx"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_APPBUNDLE_PATH:
+        - "/Users/macintosh/Applications"
+        - "/Applications"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1168 (find_path)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1642 (_MPI_split_include_dirs)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "path"
+    variable: "MPI_CXX_HEADER_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpi.h"
+    candidate_directories:
+      - "/opt/anaconda3/include/"
+      - "/opt/anaconda3/"
+      - "/usr/local/Cellar/open-mpi/5.0.8/include/"
+      - "/Applications/MATLAB_R2025a.app/bin/"
+      - "/opt/anaconda3/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/X11/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/usr/local/include/"
+      - "/usr/local/"
+      - "/usr/include/"
+      - "/usr/"
+      - "/include/"
+      - "/usr/X11R6/include/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/include/"
+      - "/usr/pkg/"
+      - "/opt/include/"
+      - "/opt/"
+      - "/sw/include/"
+      - "/sw/"
+      - "/opt/local/include/"
+      - "/opt/local/"
+      - "/usr/include/X11/"
+      - "/Users/macintosh/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/Network/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    searched_directories:
+      - "/opt/anaconda3/include/mpi.h"
+      - "/opt/anaconda3/mpi.h"
+    found: "/usr/local/Cellar/open-mpi/5.0.8/include/"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1286 (try_compile)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1330 (_MPI_try_staged_settings)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1653 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:10 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode normal"
+    directories:
+      source: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-fp725k"
+      binary: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-fp725k"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_FLAGS: "-march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-fp725k'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /opt/anaconda3/bin/make -f Makefile cmTC_4d78a/fast
+        /opt/anaconda3/bin/make  -f CMakeFiles/cmTC_4d78a.dir/build.make CMakeFiles/cmTC_4d78a.dir/build
+        make[1]: Entering directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-fp725k'
+        Building CXX object CMakeFiles/cmTC_4d78a.dir/test_mpi.cpp.o
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++  -isystem /usr/local/Cellar/open-mpi/5.0.8/include -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include  -std=gnu++11 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -MD -MT CMakeFiles/cmTC_4d78a.dir/test_mpi.cpp.o -MF CMakeFiles/cmTC_4d78a.dir/test_mpi.cpp.o.d -o CMakeFiles/cmTC_4d78a.dir/test_mpi.cpp.o -c /Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-fp725k/test_mpi.cpp
+        Linking CXX executable cmTC_4d78a
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4d78a.dir/link.txt --verbose=1
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++ -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib  CMakeFiles/cmTC_4d78a.dir/test_mpi.cpp.o -o cmTC_4d78a  /usr/local/Cellar/open-mpi/5.0.8/lib/libmpi.dylib
+        make[1]: Leaving directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-fp725k'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1286 (try_compile)"
+      - "/usr/local/share/cmake/Modules/FindMPI.cmake:1680 (_MPI_try_staged_settings)"
+      - "CMakeLists.txt:10 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode MPICXX"
+    directories:
+      source: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-ajJLZd"
+      binary: "/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-ajJLZd"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_FLAGS: "-march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_MPICXX"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-ajJLZd'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /opt/anaconda3/bin/make -f Makefile cmTC_31d52/fast
+        /opt/anaconda3/bin/make  -f CMakeFiles/cmTC_31d52.dir/build.make CMakeFiles/cmTC_31d52.dir/build
+        make[1]: Entering directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-ajJLZd'
+        Building CXX object CMakeFiles/cmTC_31d52.dir/test_mpi.cpp.o
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++  -isystem /usr/local/Cellar/open-mpi/5.0.8/include -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include  -std=gnu++11 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -MD -MT CMakeFiles/cmTC_31d52.dir/test_mpi.cpp.o -MF CMakeFiles/cmTC_31d52.dir/test_mpi.cpp.o.d -o CMakeFiles/cmTC_31d52.dir/test_mpi.cpp.o -c /Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-ajJLZd/test_mpi.cpp
+        Linking CXX executable cmTC_31d52
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31d52.dir/link.txt --verbose=1
+        /opt/anaconda3/bin/x86_64-apple-darwin13.4.0-clang++ -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/opt/anaconda3/lib -L/opt/anaconda3/lib  CMakeFiles/cmTC_31d52.dir/test_mpi.cpp.o -o cmTC_31d52  /usr/local/Cellar/open-mpi/5.0.8/lib/libmpi.dylib
+        make[1]: Leaving directory '/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/CMakeScratch/TryCompile-ajJLZd'
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindPython/Support.cmake:2137 (find_program)"
+      - "/usr/local/share/cmake/Modules/FindPython.cmake:706 (include)"
+      - "CMakeLists.txt:24 (find_package)"
+    mode: "program"
+    variable: "_Python_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.14mu"
+      - "python3.14m"
+      - "python3.14u"
+      - "python3.14"
+      - "python3.14dmu"
+      - "python3.14dm"
+      - "python3.14du"
+      - "python3.14d"
+      - "python3"
+      - "python"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/Scripts/"
+      - "/opt/anaconda3/"
+    searched_directories:
+      - "/opt/anaconda3/bin/python3.14mu"
+      - "/opt/anaconda3/bin/python3.14m"
+      - "/opt/anaconda3/bin/python3.14u"
+      - "/opt/anaconda3/bin/python3.14"
+      - "/opt/anaconda3/bin/python3.14dmu"
+      - "/opt/anaconda3/bin/python3.14dm"
+      - "/opt/anaconda3/bin/python3.14du"
+      - "/opt/anaconda3/bin/python3.14d"
+      - "/opt/anaconda3/bin/python3"
+      - "/opt/anaconda3/bin/python"
+      - "/opt/anaconda3/Scripts/python3.14mu"
+      - "/opt/anaconda3/Scripts/python3.14m"
+      - "/opt/anaconda3/Scripts/python3.14u"
+      - "/opt/anaconda3/Scripts/python3.14"
+      - "/opt/anaconda3/Scripts/python3.14dmu"
+      - "/opt/anaconda3/Scripts/python3.14dm"
+      - "/opt/anaconda3/Scripts/python3.14du"
+      - "/opt/anaconda3/Scripts/python3.14d"
+      - "/opt/anaconda3/Scripts/python3"
+      - "/opt/anaconda3/Scripts/python"
+      - "/opt/anaconda3/python3.14mu"
+      - "/opt/anaconda3/python3.14m"
+      - "/opt/anaconda3/python3.14u"
+      - "/opt/anaconda3/python3.14"
+      - "/opt/anaconda3/python3.14dmu"
+      - "/opt/anaconda3/python3.14dm"
+      - "/opt/anaconda3/python3.14du"
+      - "/opt/anaconda3/python3.14d"
+      - "/opt/anaconda3/python3"
+      - "/opt/anaconda3/python"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_APPBUNDLE_PATH:
+        - "/Users/macintosh/Applications"
+        - "/Applications"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindPython/Support.cmake:2137 (find_program)"
+      - "/usr/local/share/cmake/Modules/FindPython.cmake:706 (include)"
+      - "CMakeLists.txt:24 (find_package)"
+    mode: "program"
+    variable: "_Python_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.12mu"
+      - "python3.12m"
+      - "python3.12u"
+      - "python3.12"
+      - "python3.12dmu"
+      - "python3.12dm"
+      - "python3.12du"
+      - "python3.12d"
+      - "python3"
+      - "python"
+    candidate_directories:
+      - "/opt/anaconda3/bin/"
+      - "/opt/anaconda3/Scripts/"
+      - "/opt/anaconda3/"
+    searched_directories:
+      - "/opt/anaconda3/bin/python3.12mu"
+      - "/opt/anaconda3/bin/python3.12m"
+      - "/opt/anaconda3/bin/python3.12u"
+    found: "/opt/anaconda3/bin/python3.12"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_APPBUNDLE_PATH:
+        - "/Users/macintosh/Applications"
+        - "/Applications"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindPython/Support.cmake:3194 (find_library)"
+      - "/usr/local/share/cmake/Modules/FindPython.cmake:706 (include)"
+      - "CMakeLists.txt:24 (find_package)"
+    mode: "library"
+    variable: "_Python_LIBRARY_RELEASE"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python312"
+      - "python3.12"
+    candidate_directories:
+      - "/opt/anaconda3/lib/"
+      - "/opt/anaconda3/lib/"
+      - "/opt/anaconda3/"
+      - "/opt/anaconda3/lib/"
+      - "/opt/anaconda3/"
+      - "/opt/anaconda3/lib/python3.12/config-3.12-darwin/"
+    searched_directories:
+      - "/opt/anaconda3/lib/"
+    found: "/opt/anaconda3/lib/libpython3.12.dylib"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindPython/Support.cmake:3709 (find_path)"
+      - "/usr/local/share/cmake/Modules/FindPython.cmake:706 (include)"
+      - "CMakeLists.txt:24 (find_package)"
+    mode: "path"
+    variable: "_Python_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "Python.h"
+    candidate_directories:
+      - "/opt/anaconda3/include/"
+      - "/opt/anaconda3/"
+      - "/opt/anaconda3/include/python3.12/"
+    searched_directories:
+      - "/opt/anaconda3/include/Python.h"
+      - "/opt/anaconda3/Python.h"
+    found: "/opt/anaconda3/include/python3.12/"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/anaconda3"
+      ENV{PATH}:
+        - "/Applications/MATLAB_R2025a.app/bin"
+        - "/opt/anaconda3/bin"
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/X11/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/macintosh/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+...

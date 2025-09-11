@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/macintosh/UNM/CS542/Project/main/build/cmake_install.cmake",
+		"/Users/macintosh/UNM/CS542/Project/main/build/src/cmake_install.cmake",
+		"/Users/macintosh/UNM/CS542/Project/main/build/src/tests/cmake_install.cmake",
+		"/Users/macintosh/UNM/CS542/Project/main/build/examples/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

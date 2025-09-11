@@ -1,0 +1,24 @@
+Start testing: Aug 30 19:59 MDT
+----------------------------------------------------------
+1/1 Testing: mpitest.ctest
+1/1 Test: mpitest.ctest
+Command: "/bin/sh" "/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/mpitest.ctest"
+Directory: /Users/macintosh/UNM/CS542/Book/Chapter2/2.1/build
+"mpitest.ctest" start time: Aug 30 19:59 MDT
+Output:
+----------------------------------------------------------
+### Maximum absolute error in matching lines = 1.40e-03 at line 1 field 4
+### Maximum relative error in matching lines = 1.40e-04 at line 1 field 4
+test1 exit code: 0
+### Maximum absolute error in matching lines = 1.33e-03 at line 1 field 4
+### Maximum relative error in matching lines = 1.33e-04 at line 1 field 4
+test2 exit code: 0
+<end of output>
+Test time =  31.20 sec
+----------------------------------------------------------
+Test Passed.
+"mpitest.ctest" end time: Aug 30 19:59 MDT
+"mpitest.ctest" time elapsed: 00:00:31
+----------------------------------------------------------
+
+End testing: Aug 30 19:59 MDT
