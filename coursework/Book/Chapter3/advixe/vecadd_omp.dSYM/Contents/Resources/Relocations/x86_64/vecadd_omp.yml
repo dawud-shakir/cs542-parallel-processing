@@ -1,0 +1,6 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     vecadd_omp
+relocations:
+  - { offset: 0x82, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x40, symBinAddr: 0x100000E00, symSize: 0x12E }
+...

@@ -1,0 +1,18 @@
+        -:    0:Source:/Users/macintosh/UNM/CS542/Book/Chapter2/2.1/coverage_test.c
+        -:    0:Graph:coverage_test.c.gcno
+        -:    0:Data:coverage_test.c.gcda
+        -:    0:Runs:1
+        -:    0:Programs:1
+        -:    1:#include <stdio.h>
+        -:    2:
+        1:    3:int main(void) {
+        1:    4:    int x = 0;
+        -:    5:
+        1:    6:    if (x > 0) {
+    #####:    7:        printf("x is positive!\n");
+    #####:    8:    } else {
+        1:    9:        printf("x is not positive!\n");
+        -:   10:    }
+        -:   11:
+        1:   12:    return 0;
+        1:   13:}

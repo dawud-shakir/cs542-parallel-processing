@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/macintosh/UNM/CS542/Project/omp-demo/build",
+  "command": "/usr/local/bin/g++-15   -march=core2 -mtune=haswell -mssse3 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe  -fvisibility-inlines-hidden -fmessage-length=0 -isystem /opt/anaconda3/include -g -std=gnu++17 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fopenmp -o CMakeFiles/omp_demo.dir/main.cpp.o -c /Users/macintosh/UNM/CS542/Project/omp-demo/main.cpp",
+  "file": "/Users/macintosh/UNM/CS542/Project/omp-demo/main.cpp",
+  "output": "CMakeFiles/omp_demo.dir/main.cpp.o"
+}
+]

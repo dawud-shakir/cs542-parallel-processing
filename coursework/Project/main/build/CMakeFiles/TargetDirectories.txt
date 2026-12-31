@@ -1,0 +1,17 @@
+/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/tutorial.dir
+/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/test.dir
+/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/edit_cache.dir
+/Users/macintosh/UNM/CS542/Project/main/build/CMakeFiles/rebuild_cache.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/CMakeFiles/test.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/CMakeFiles/edit_cache.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/CMakeFiles/rebuild_cache.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/tests/CMakeFiles/test_finalize.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/tests/CMakeFiles/test_init.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/tests/CMakeFiles/test_print.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/tests/CMakeFiles/test.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/tests/CMakeFiles/edit_cache.dir
+/Users/macintosh/UNM/CS542/Project/main/build/src/tests/CMakeFiles/rebuild_cache.dir
+/Users/macintosh/UNM/CS542/Project/main/build/examples/CMakeFiles/example.dir
+/Users/macintosh/UNM/CS542/Project/main/build/examples/CMakeFiles/test.dir
+/Users/macintosh/UNM/CS542/Project/main/build/examples/CMakeFiles/edit_cache.dir
+/Users/macintosh/UNM/CS542/Project/main/build/examples/CMakeFiles/rebuild_cache.dir

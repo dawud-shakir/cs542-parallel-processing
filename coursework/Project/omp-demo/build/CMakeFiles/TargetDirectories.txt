@@ -1,0 +1,3 @@
+/Users/macintosh/UNM/CS542/Project/omp-demo/build/CMakeFiles/omp_demo.dir
+/Users/macintosh/UNM/CS542/Project/omp-demo/build/CMakeFiles/edit_cache.dir
+/Users/macintosh/UNM/CS542/Project/omp-demo/build/CMakeFiles/rebuild_cache.dir

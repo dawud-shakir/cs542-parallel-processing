@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug omp_demo",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/omp_demo",
+      "args": ["6"],                               // example
+      "environment": [
+        { "name": "OMP_NUM_THREADS", "value": "3" }
+      ],
+      "cwd": "${workspaceFolder}/build",
+      "MIMode": "lldb",                            // macOS default debugger
+      "externalConsole": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+#!/bin/sh
+./TimeIt > run0.out
+mpirun -n 1 ./MPITimeIt > run1.out
+mpirun -n 2 ./MPITimeIt > run2.out
+
+# 0 (the same) if they differ by less than 1E-4
+ndiff --relative-error 1.0e-4 --silent run1.out run2.out
+test1=$?
+# Echo will only show on fail or if run with -V
+echo "test1 exit code: $test1" 
+
+# 0 (the same) if they differ by less than 1E-4
+ndiff --relative-error 1.0e-4 --silent run0.out run2.out
+test2=$?
+# Echo will only show on fail or if run with -V
+echo "test2 exit code: $test2"
+
+./coverage_test > coverage_test.out
+
+# Exit with cumulative status code so CTest can report pass or fail
+# 0 means pass, non-zero means fail.
+exit "$(($test1+$test2))"
